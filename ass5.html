@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+      }
+
+      .container {
+        height: 450px;
+        width: 400px;
+        display: flex;
+        flex-direction: column;
+        background-color: rgb(255, 255, 255);
+        border: 15px solid black;
+        padding-left: 20px;
+        padding-right: 20px;
+      }
+      .c2 {
+        display: flex;
+        justify-content: space-between;
+        height: 160px;
+        width: cover;
+        background-color: rgb(99, 64, 144);
+        padding-left: 12px;
+      }
+
+      .img1 {
+        vertical-align: middle;
+        width: 20px;
+      }
+      .img2 {
+        height: 140px;
+        width: 100px;
+        padding-top: 10px;
+        padding-right: 6px;
+      }
+      .stats-col {
+        padding: 10px;
+      }
+      .stat-row {
+        display: flex;
+        justify-content: space-between;
+        padding: 5px 0;
+        border-bottom: 1px solid #eee;
+      }
+      .img3 {
+        width: 20px;
+      }
+      .profile {
+        text-align: right;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h3>Player Statistics</h3>
+      <div class="c2">
+        <div>
+          <h3>Cristaino Ronaldo</h3>
+          <p>Forward</p>
+          <img
+            class="img1"
+            src="https://cdn.britannica.com/88/3588-050-323A5397/Flag-Portugal.jpg"
+          />Portugal
+        </div>
+        <img
+          class="img2"
+          src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Cristiano_Ronaldo_WC2022_-_01_%28cropped%29.jpg"
+        />
+      </div>
+      <div class="stats-col">
+        <div class="stat-row">
+          <span>Club</span>
+          <span style="color: rgb(178, 110, 110)"
+            >Bayern Munich<img
+              class="img3"
+              src="https://th.bing.com/th/id/OIP.i_FZtc_DYf-z5dlmE2OvGgHaEK?w=328&h=185&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"
+          /></span>
+        </div>
+        <div class="stat-row">
+          <span>Appearances</span>
+          <span>22</span>
+        </div>
+        <div class="stat-row">
+          <span>Goals</span>
+          <span>5</span>
+        </div>
+        <div class="stat-row">
+          <span>Assists</span>
+          <span>1</span>
+        </div>
+        <div class="stat-row" style="border-bottom: none">
+          <span>Shots</span>
+          <span>24</span>
+        </div>
+      </div>
+      <div class="profile">
+        <a href="#" style="color: rgb(157, 103, 103)">Player Profile →</a>
+      </div>
+    </div>
+  </body>
+</html>

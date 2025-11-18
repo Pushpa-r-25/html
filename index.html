@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random Changing Colors</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: sans-serif;
+        background: rgba(212, 193, 193, 0.799);
+        transition: background-color 0.4s ease;
+      }
+      .container {
+        width: 350px;
+        height: 300px;
+        background-color: rgb(115, 192, 192);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(180, 134, 134, 0.2);
+      }
+      .text {
+        font-size: 40px;
+        margin-bottom: 40px;
+        color: white;
+      }
+      button {
+        padding: 15px 40px;
+        font-size: 16px;
+        border: none;
+        border-radius: 8px;
+        background-color: white;
+        color: black;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+      button:hover {
+        background-color: #ddd;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="text" id="colorText">#000000</div>
+      <button onclick="changeColor()">Change Color</button>
+    </div>
+
+    <script>
+      function changeColor() {
+        var randomColor = Math.floor(Math.random() * 16777215).toString(16);
+        var hexColor = "#" + randomColor;
+
+        document.body.style.backgroundColor = hexColor;
+        document.getElementById("colorText").innerText = hexColor;
+
+        console.log(hexColor);
+      }
+    </script>
+  </body>
+</html>

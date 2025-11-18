@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment 4</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+      }
+
+      .card {
+        background: #dbd6d68e;
+        width: 280px;
+        border-radius: 5px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        text-align: center;
+        padding: 20px 15px;
+      }
+
+      .card h2 {
+        margin: 0;
+        font-size: 24px;
+        font-family: "Times New Roman", Times, serif;
+        font-weight: bold;
+      }
+
+      .price {
+        font-size: 13px;
+        color: #555;
+        margin-top: 8px;
+      }
+
+      .badge {
+        display: inline-block;
+        background: #555;
+        color: white;
+        padding: 4px 10px;
+        border-radius: 5px;
+        font-size: 11px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+      }
+
+      .card img {
+        display: block;
+        margin: 0 auto 15px auto;
+        width: 150px;
+        height: 150px;
+        object-fit: contain;
+      }
+
+      .menu-title {
+        text-align: left;
+        font-size: 14px;
+        font-weight: bold;
+        margin: 8px 0 5px 4px;
+        color: #333;
+      }
+
+      .menu {
+        background: white;
+        border-radius: 2px;
+        overflow: hidden;
+        margin-top: 5px;
+        text-align: left;
+      }
+
+      .menu-item {
+        padding: 12px;
+        border-bottom: 1px solid #ddd;
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        cursor: pointer;
+        border-radius: 10px;
+      }
+
+      .outer {
+        padding: 10px 15px 12px 15px;
+        background: black;
+      }
+
+      .menu-item:last-child {
+        border-bottom: none;
+      }
+
+      .menu-item:hover {
+        background: #f9f9f9;
+      }
+
+      .menu-item i {
+        color: #444;
+        width: 18px;
+        text-align: center;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="outer">
+      <div class="card">
+        <h2>Wheels LLC</h2>
+        <div class="price">starting from 630 $</div>
+        <div class="badge">available for sale</div>
+
+        <img
+          src="https://i.ebayimg.com/images/g/F6EAAOSwxchkuhJ~/s-l1200.jpg"
+          alt="Wheel"
+        />
+
+        <div class="menu-title">Menu</div>
+
+        <div class="menu">
+          <div class="menu-item">
+            <i class="fas fa-list"></i> Full Characteristics
+          </div>
+          <div class="menu-item"><i class="fas fa-cogs"></i> Configure</div>
+          <div class="menu-item"><i class="fas fa-plus"></i> Add Item</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

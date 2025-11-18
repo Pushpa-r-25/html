@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Live Counter</title>
+    <style>
+      body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #f9f9f9;
+        margin: 0;
+      }
+
+      .container {
+        text-align: center;
+      }
+
+      textarea {
+        width: 250px;
+        height: 80px;
+        font-size: 16px;
+        padding: 10px;
+      }
+
+      #count {
+        margin-top: 8px;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <textarea
+        id="tweet"
+        maxlength="280"
+        placeholder="Type here..."
+      ></textarea>
+      <div id="count">280</div>
+    </div>
+
+    <script>
+      const textarea = document.getElementById("tweet");
+      const counter = document.getElementById("count");
+      const maxLength = 280;
+
+      textarea.addEventListener("input", () => {
+        const remaining = maxLength - textarea.value.length;
+        counter.textContent = remaining;
+      });
+    </script>
+  </body>
+</html>

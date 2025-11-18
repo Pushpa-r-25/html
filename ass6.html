@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pro Plan Card</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        font-family: sans-serif;
+        background: #f4f4f9;
+      }
+      .card {
+        background: #fff;
+        padding: 20px;
+        border-radius: 10px;
+        text-align: center;
+        width: 280px;
+      }
+      .price {
+        font-size: 28px;
+        font-weight: bold;
+        margin: 10px 0;
+      }
+      button {
+        background: #007bff;
+        color: #fff;
+        border: 0;
+        padding: 10px 15px;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #3e464e;
+      }
+      ul {
+        list-style: none;
+        padding: 0;
+        text-align: left;
+      }
+      li::before {
+        content: "✔ ";
+        color: green;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h2>Pro Plan</h2>
+      <div class="price">$8</div>
+      <p>Equip your team with world-class features</p>
+      <button>Free Trial</button>
+      <ul>
+        <li>Custom fields and permissions</li>
+        <li>Membership management</li>
+        <li>Enhanced automations</li>
+        <li>Email and chat support</li>
+        <li>Cloud Integrations</li>
+      </ul>
+    </div>
+  </body>
+</html>

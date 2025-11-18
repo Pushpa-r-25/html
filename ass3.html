@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Live Server Component</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        background-color: #282c34;
+        color: #e0e0e0;
+        font-family: Arial, Helvetica, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+
+      .card-container {
+        width: 350px;
+        background: #1e1e1e;
+        border: 1px solid #3c3c3c;
+        border-radius: 12px;
+        padding: 20px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+        display: flex;
+        flex-direction: column;
+      }
+
+      .card-header {
+        display: flex;
+        justify-content: flex-end;
+        margin-bottom: 15px;
+      }
+
+      .free-badge {
+        background: #6a1a7e;
+        color: #fff;
+        padding: 4px 10px;
+        border-radius: 50px;
+        font-size: 12px;
+        font-weight: 500;
+      }
+
+      .card-content {
+        text-align: center;
+      }
+
+      .card-icon {
+        width: 50px;
+        height: 50px;
+        background: #a52ec2;
+        border-radius: 10px;
+        margin: 0 auto 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #fff;
+      }
+
+      .card-title {
+        font-size: 24px;
+        font-weight: 600;
+        margin-bottom: 10px;
+      }
+
+      .card-description {
+        font-size: 14px;
+        color: #a0a0a0;
+        line-height: 1.5;
+        margin-bottom: 20px;
+      }
+
+      .card-footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 20px;
+        font-size: 14px;
+        color: #a0a0a0;
+      }
+
+      .rating-stars span {
+        color: #444;
+      }
+
+      .rating-stars .active {
+        color: #ffc107;
+      }
+
+      .install-button {
+        background: transparent;
+        border: 1px solid #9f7a7a;
+        color: #e0e0e0;
+        padding: 10px 20px;
+        border-radius: 5px;
+        font-size: 16px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: 0.3s;
+        width: 100%;
+      }
+
+      .install-button:hover {
+        background: #5a056f;
+        color: #000;
+        border-color: #6a1a7e;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card-container">
+      <div class="card-header">
+        <span class="free-badge">Free</span>
+      </div>
+      <div class="card-content">
+        <div class="card-icon">liveser</div>
+        <h2 class="card-title">Live Server</h2>
+        <p class="card-description">
+          Live Server provides a convenient way to launch your website in
+          development mode allowing you to view changes in real-time.
+        </p>
+        <div class="card-footer">
+          <div class="rating-stars">
+            <span class="active">&#9733;</span>
+            <span class="active">&#9733;</span>
+            <span class="active">&#9733;</span>
+            <span class="active">&#9733;</span>
+            <span>&#9733;</span>
+          </div>
+          <span>1.1k</span>
+          <span>951.4k installs</span>
+        </div>
+        <button class="install-button">INSTALL LOCALLY</button>
+      </div>
+    </div>
+  </body>
+</html>
